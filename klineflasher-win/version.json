@@ -1,0 +1,6 @@
+{
+  "version_code": 115,
+  "version_name": "v1.15",
+  "zip": "KLineFlasher-v1.15-update.zip",
+  "notes": "Adds the launch auto-updater: checks on every start, update required to continue"
+}
